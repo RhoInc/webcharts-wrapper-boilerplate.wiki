@@ -24,8 +24,8 @@ In addition to standard README.md and LICENSE.md files. The boilerplate code inc
 - `/src/defaultSettings.js` - json objects for providing default settings for webcharts `chart` and `control` objects. 
 - `/src/on_____.js`- custom callback functions to be attached to webcharts `chart` objects
 - `/src/wrapper_es6.js` - framework for the final wrapper function (written in ES6)
-- `/src/bin/` - folder for any custom functions to be used in the wrapper
-- `/chartfoundry/binding.js` _Optional_ - defines custom data mappings and settings for use in [chartfoundry]()
+- `/src/bin/` (_optional_) - folder for any custom functions to be used in the wrapper
+- `/chartfoundry/binding.js` (_optional_) - defines custom data mappings and settings for use in [chartfoundry]()
 
 The build process combines those files to create: 
 - `wrapper.js`
