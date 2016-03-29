@@ -20,12 +20,12 @@ To create a reusable wrapper should follow these steps:
 
 In addition to standard README.md and LICENSE.md files. The boilerplate code includes the following standard files which will be customized for each separate wrapper function:
 
-- `package.json`
-- `/src/defaultSettings`
-- `/src/on_____.js`
-- `/src/wrapper_es6.js`
-- `/src/bin/` 
-- `/chartfoundry/binding.js` 
+- `package.json` - node.js configuration identifying external requirements and defining the build process
+- `/src/defaultSettings.js` - json objects for providing default settings for webcharts `chart` and `control` objects. 
+- `/src/on_____.js`- custom callback functions to be attached to webcharts `chart` objects
+- `/src/wrapper_es6.js` - framework for the final wrapper function (written in ES6)
+- `/src/bin/` - folder for any custom functions to be used in the wrapper
+- `/chartfoundry/binding.js` _Optional_ - defines custom data mappings and settings for use in [chartfoundry]()
 
 The build process combines those files to create: 
 - `wrapper.js`
