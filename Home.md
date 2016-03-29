@@ -10,11 +10,12 @@ Several [examples]() using this framework are available.
 
 #Workflow
 
-To create a reusable wrapper should follow these steps: 
-1 - Copy the boilerplate code to a new library
-2 - Customize the boilerplate code for the specific graphic
-3 - Compile/build the code to create a `wrapper.js` that is ready to use in standard ES5 javascript environments.
-4 - (Optional) Compile/build the code to create a `cf-renderer.js` function that can be used in Rho's (soon to be publicly released) ChartFoundry environment. 
+Steps to create a reusable wrapper using this library: 
+
+1. Copy the boilerplate code to a new library
+2. Customize the boilerplate code for the specific graphic
+3. Compile/build the code to create a `wrapper.js` that is ready to use in standard ES5 javascript environments.
+4. (Optional) Compile/build the code to create a `cf-renderer.js` function that can be used in Rho's (soon to be publicly released) ChartFoundry environment. 
 
 #Boilerplate components
 
