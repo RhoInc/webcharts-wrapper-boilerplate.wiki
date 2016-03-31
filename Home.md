@@ -30,11 +30,12 @@ In addition to placeholders for the standard README.md and LICENSE.md files, thi
 - `/src/on_____.js`- custom callback functions to be attached to webcharts `chart` objects
 - `/src/wrapper_es6.js` - framework for the final wrapper function (written in ES6)
 - `/src/bin/` (_optional_) - folder for any custom functions to be used in the wrapper. 
-- `/chartfoundry/binding.js` (_optional_) - defines custom data mappings and settings for use in [chartfoundry]()
+- `/src/chartfoundry/binding.js` (_optional_) - defines custom data mappings and settings for use in [chartfoundry]()
 
-Two scripts are included for use in building the wrapper functions. These generally do not need to be modified. 
+Two scripts and several utility functions are included for use in building the wrapper functions. These generally do not need to be modified. 
 - `/scripts/rollup.wrapper.config.js` - combines the items above to create the reusable ES5 function in `wrapper.js`
 - `/scripts/rollup.ch-renderer.config.js` (_optional_) - combines the items above to create [ChartFoundry]() renderer
+- `/src/util` and `scr/chartfoundry/util/` - various utility functions for building the renderers
 
 The build process combines those files to create: 
 - `wrapper.js`
