@@ -19,7 +19,7 @@ Steps to create a reusable wrapper using this library:
  - run `npm install`
  - run `npm run build`
 4. (Optional) Compile/build the code to create a `cf-renderer.js` function that can be used in Rho's (soon to be publicly released) ChartFoundry environment. 
- - run `npm run build-webcharts`
+ - run `npm run build-chartfoundry`
 
 #Boilerplate files
 
