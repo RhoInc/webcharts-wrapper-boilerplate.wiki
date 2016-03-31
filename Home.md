@@ -17,7 +17,7 @@ Steps to create a reusable wrapper using this library:
 3. Compile/build the code to create a `wrapper.js` that is ready to use in standard ES5 javascript environments.
 4. (Optional) Compile/build the code to create a `cf-renderer.js` function that can be used in Rho's (soon to be publicly released) ChartFoundry environment. 
 
-#Boilerplate components
+#Boilerplate files
 
 In addition to standard README.md and LICENSE.md files. The boilerplate code includes the following standard files which will be customized for each separate wrapper function:
 
