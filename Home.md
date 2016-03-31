@@ -28,9 +28,13 @@ In addition to standard README.md and LICENSE.md files. The boilerplate code inc
 - `/src/bin/` (_optional_) - folder for any custom functions to be used in the wrapper
 - `/chartfoundry/binding.js` (_optional_) - defines custom data mappings and settings for use in [chartfoundry]()
 
+Two scripts are included for use in building the wrapper functions. These generally do not need to be modified. 
+- `/scripts/rollup.wrapper.config.js` - combines the items above to create the reusable ES5 function in `wrapper.js`
+- `/scripts/rollup.ch-renderer.config.js` (_optional_) - combines the items above to create [ChartFoundry]() renderer
+
 The build process combines those files to create: 
 - `wrapper.js`
-- `/chartfoundry/cf-render.js`
+- `/chartfoundry/cf-renderer.js`
 
 #Examples
 Several reusable functions have been built using this library as the base:
