@@ -42,7 +42,5 @@ The build process combines those files to create:
 - `/chartfoundry/cf-renderer.js`
 
 #Examples
-Several reusable functions have been built using this library as the base:
-- Ex1
-- Ex2
-- Ex3
+Libraries built using this library as the base:
+- [Adverse Event Timelines](https://github.com/RhoInc/se-ae-timelines/)
