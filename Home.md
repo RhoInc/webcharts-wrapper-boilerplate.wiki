@@ -36,6 +36,7 @@ Steps to create a reusable wrapper using this library:
 2. Update the boilerplate files.
   - Update `package.json` - Update project name, version and description. Update file names throughout. 
   - Update `readme.md ` - Give a brief description of your project and link to the wiki. 
+  - Update `/scripts/rollup.wrapper.config.js` with the proper library name.
   - Update `./src/default-settings.js` - Provide a default settings object, default inputs for the controls, and any standard mappings (or leave them blank). 
   - Add custom callbacks using the `on_____.js` files (or leave them blank)
   - Update `wrapper.js` - Check to make sure the controls behaviour is correct. There are lots of other advanced customizations you can make here as well. 
