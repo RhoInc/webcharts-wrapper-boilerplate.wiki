@@ -16,7 +16,7 @@ In addition to placeholders for the standard README.md and LICENSE.md files, thi
 - `/src/defaultSettings.js` - json objects for providing default settings for webcharts `chart` and `control` objects. 
 - `/src/on_____.js`- custom callback functions to be attached to webcharts `chart` objects
 - `/src/wrapper.js` - framework for the final wrapper function (written in ES6)
-- `/src/chartfoundry/binding.js` (_optional_) - defines custom data mappings and settings for use in [chartfoundry]()
+- `/src/react/binding.js` (_optional_) - defines custom data mappings and settings for use in [chartfoundry]()
 - Users can also add any additional custom scripts to the `/src` folder.
 
 Two scripts and several utility functions are included for use in building the wrapper functions. These generally do not need to be modified. 
@@ -46,9 +46,22 @@ Steps to create a reusable wrapper using this library:
  - run `npm run build`
  - your new .js file, with the name specified in `package.json, will be created in the `./build` folder
 4. Create a sample chart in a gist to make sure the new renderer is working as expected. 
-5. (Optional) Compile/build the code to create a `cf-renderer.js` function that can be used in Rho's (soon to be publicly released) ChartFoundry environment. 
- - run `npm run build-chartfoundry`
+5. _(Optional)_ Create a stand-alone react.js module along with an example 
+  - Update `./src/react/binding.js` to include all configurable properties. The boilerplate code already includes standard webcharts [configuration options](), so only custom options need to be added manually. 
+  - Run `npm run build-react` to compile/build the code to create `./build/yourRenderer-react.js` renderer. To facilitate compatibility with the [ChartFoundry]() environment the react component has the following properties by default:
 
+ ``` javascript
+        var props = {
+          id: 'id',
+          chartProperties: {}, 
+          dataMappings: {},
+          template: { chartProperties: {}, dataMappings: {}, controls: [] },
+          data: data
+        };
+```
+ - Create a sample chart in a gist to make sure the new renderer is working as expected. 
+ 
+6. _(Optional)_ Test the chart in ChartFoundry
 
 #Examples
 Libraries built using this library as the base:
