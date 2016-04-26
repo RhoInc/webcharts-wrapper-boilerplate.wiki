@@ -1,4 +1,4 @@
-#Step-by-Step process For Creating Wrapper Functions
+#Process to Create Wrapper Functions
 
 ## Vanilla Javascript (Requires D3 and webcharts only)
 Steps to create a reusable wrapper using this library: 
