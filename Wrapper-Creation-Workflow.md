@@ -24,9 +24,7 @@ Steps to create a reusable wrapper using this library:
 2. Update `./src/react/binding.js` to include all configurable properties. The boilerplate code already includes standard webcharts [configuration options](), so only custom options need to be added manually. 
 3. Update `./src/react/Renderer.js` paying special attention to the following points.
   - Update the `describeCode()` function to use the proper function name and reference any additional dependencies. 
-  - Update the `const shell` declaration (around line 33) to match the basic structure of your settings object. 
-  - Update the 
-  - Udpate hte 
+  - Update the `const shell` declaration (around line 33) to match the structure of your settings object. 
 3a. Update `.src/react/util/reactTemplate.js` 
   - Line 5: Update `ReactYourProjectName` to match your project name?
 4. Run `npm run build-react` to compile/build the code to create `./build/yourRenderer-react.js` renderer. 
