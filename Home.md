@@ -10,7 +10,7 @@ Several [examples](#examples) using this framework are available.
 
 #Boilerplate files
 
-In addition to placeholders for the standard README.md and LICENSE.md files, this boilerplate library includes files which can be customized for each wrapper function. Separate build processes and included for vanilla javascript and react.js. 
+In addition to placeholders for the standard README.md and LICENSE.md files, this boilerplate library includes files which can be customized for each wrapper function. Two separate build processes are included in the boilerplate code. The first is for vanilla javascript and creates a simple stand-alone javascript function. The second build process creates a react.js component that is suitable for use with the soon-to-be-publicly-releases ChartFoundry platform. 
 
 ## Vanilla JavaScript (d3 and webcharts only)
 The following files are required for the vanilla javascript build:
@@ -22,13 +22,12 @@ The following files are required for the vanilla javascript build:
 
 Users can also add any additional custom code in the `/src/util` folder.
 
-## React.js (react.js, d3 and webcharts)
-And 2 additional files are used for the React build: 
+## ChartFoundry (react.js, d3 and webcharts)
+And several additional files are used for to build the React component used in ChartFoundry including: 
 
 - `/src/react/binding.js` - defines custom data mappings and settings for the react component
-- `/src/react/Renderer.js` - entry point for building the react component. 
 
-Users can also add any additional custom code in the `/src/react/util` folder.
+Other standard files that shouldn't need customization in most cases are included in the `/src/react/util` folder.
 
 ## Scripts and Utility code
 
