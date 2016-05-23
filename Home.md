@@ -46,3 +46,4 @@ The build process creates 2 compiled in the build folder files:
 #Examples
 Libraries built using this library as the base:
 - [Adverse Event Timelines](https://github.com/RhoInc/se-ae-timelines/)
+- [Safety Histogram](https://github.com/RhoInc/safety-histogram)
