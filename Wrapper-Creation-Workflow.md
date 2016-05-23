@@ -18,24 +18,12 @@ Steps to create a reusable wrapper using this library:
  - your new .js file, with the name specified in `package.json, will be created in the `./build` folder
 4. Create a sample chart in a gist to make sure the new renderer is working as expected. 
 
-## ReactJS (requires react, d3 and webcharts)
+## ChartFoundry Renderer (requires react, d3 and webcharts)
 
 1. Complete steps 1 through 3 above. 
 2. Update `./src/react/binding.js` to include all configurable properties. The boilerplate code already includes standard webcharts [configuration options](), so only custom options need to be added manually. 
-3. Update `./src/react/Renderer.js` paying special attention to the following points.
+3. Update `./src/react/util/Renderer.js` paying special attention to the following points.
   - Update the `describeCode()` function to use the proper function name and reference any additional dependencies. 
   - Update the `const shell` declaration (around line 33) to match the structure of your settings object. 
 4. Run `npm run build-chf` to compile/build the code to create `./build/yourRenderer-react.js` renderer. 
 5. Create a sample react-based chart in a gist to make sure the new renderer is working as expected. 
-
-Note: To facilitate compatibility with the [ChartFoundry]() environment the react component has the following properties by default:
-
- ``` javascript
-        var props = {
-          id: 'id',
-          chartProperties: {}, 
-          dataMappings: {},
-          template: { chartProperties: {}, dataMappings: {}, controls: [] },
-          data: data
-        };
-```
