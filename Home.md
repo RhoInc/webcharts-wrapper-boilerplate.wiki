@@ -39,9 +39,9 @@ Two scripts and several utility functions are included for use in building the w
 Various utility functions for building the renderers are saved in `/src/util` and `scr/chartfoundry/util/`. These generally do not need to be modified. 
 
 # Build Process
-The build process creates 2 compiled in the build folder files: 
+The build process creates 2 compiled files in the build folder files: 
 - The final vanilla javascript file to be included in webpages is `.\build\yourRendererName.js`. It is generated using the files listed above with the `npm run build` command. 
-- The final react file is `.\build\yourRendererName-react.js`. It is generated using the `npm run build-react` command. 
+- The final ChartFoundry file is `.\build\yourRendererName-react.js`. It is generated using the `npm run build-react` command. 
 
 #Examples
 Libraries built using this library as the base:
