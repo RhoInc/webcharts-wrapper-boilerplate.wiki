@@ -1,6 +1,8 @@
 #Process to Create Wrapper Functions
 
-## Vanilla JavaScript (Requires D3 and Webcharts only)
+## Vanilla JavaScript 
+**Requires D3 and Webcharts only**
+
 Steps to create a reusable wrapper using this library: 
 
 1. Clone this repository and use it to create a new repository for your project.
@@ -19,7 +21,8 @@ Steps to create a reusable wrapper using this library:
  - your new .js file, with the name specified in `package.json, will be created in the `./build` folder
 4. Create a sample chart in a Gist to make sure the new renderer is working as expected. 
 
-## ChartFoundry Renderer (requires React, D3 and Webcharts)
+## ChartFoundry Renderer 
+**requires React, D3 and Webcharts**
 
 1. Complete steps 1 through 3 above. 
 2. Update `./src/chartfoundry/binding.js` to include all configurable properties. The boilerplate code already includes standard Webcharts [configuration options](), so only custom options need to be added manually. 
