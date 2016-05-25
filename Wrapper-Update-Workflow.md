@@ -11,4 +11,5 @@
 7. Test that the existing examples (gists) still work.
 8. Consider updating a gist or creating a new one to demonstrate new functionality.
 9. Tag/Release the new version. 
-10. If the wrapper is used in ChartFoundry, make an new feature branch and test the updated renderer there. 
+10. Upload a versioned copy of the current build to `https://graphics.rhoworld.com/src/`
+11. If the wrapper is used in ChartFoundry, make an new feature branch and test the updated renderer there. 
