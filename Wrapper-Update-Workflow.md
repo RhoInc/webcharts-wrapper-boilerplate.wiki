@@ -1,0 +1,13 @@
+#Process to Update Wrapper Functions
+
+1. Create a branch for the new feature
+2. Update files in the `/scr` as needed to add new functionality
+3. Update versions in the following locations:
+- `package.json`
+- `./src/chartfoundry/util/renderer.js`
+4. Build new versions of the renderers in the branch.
+5. Test the new functionality.
+6. Pull the branch in to the master branch.
+7. Test that the existing examples (gists) still work.
+8. Consider updating a gist or creating a new one to demonstrate new functionality.
+9. Tag/Release the new version. 
