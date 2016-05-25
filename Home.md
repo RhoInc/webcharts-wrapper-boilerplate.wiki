@@ -47,3 +47,6 @@ The build process creates 2 compiled files in the build folder files:
 Libraries built using this library as the base:
 - [Adverse Event Timelines](https://github.com/RhoInc/se-ae-timelines/)
 - [Safety Histogram](https://github.com/RhoInc/safety-histogram)
+- [Safety Outlier Explorer](https://github.com/RhoInc/safety-outlier-explorer)
+- [Safety Shift Plot](https://github.com/RhoInc/safety-shift-plot)
+- [Safety Results Over time](https://github.com/RhoInc/safety-results-over-time)
