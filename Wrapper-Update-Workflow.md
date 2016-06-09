@@ -12,4 +12,6 @@
 8. Consider updating a gist or creating a new one to demonstrate new functionality.
 9. Tag/Release the new version. 
 10. Upload a versioned copy of the current build to `https://graphics.rhoworld.com/src/`
-11. If the wrapper is used in ChartFoundry, make an new feature branch and test the updated renderer there. 
+11. Publish the library to NPM. See [here](https://github.com/RhoInc/webcharts-wrapper-boilerplate/wiki/Wrapper-Creation-Workflow#phase-3---publish-to-npm-rho-specifi) for details.
+12. If the wrapper is used in ChartFoundry, make an new feature branch and test the updated renderer there. 
+
