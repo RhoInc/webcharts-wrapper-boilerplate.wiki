@@ -1,6 +1,6 @@
 #Process to Create Wrapper Functions
 
-## Vanilla JavaScript 
+## Phase 1 - Vanilla JavaScript 
 **Requires D3 and Webcharts only**
 
 Steps to create a reusable wrapper using this library: 
@@ -21,7 +21,7 @@ Steps to create a reusable wrapper using this library:
  - your new .js file, with the name specified in `package.json, will be created in the `./build` folder
 4. Create a sample chart in a Gist to make sure the new renderer is working as expected. 
 
-## ChartFoundry Renderer 
+## Phase 2 - ChartFoundry Renderer 
 **requires React, D3 and Webcharts**
 
 1. Complete steps 1 through 3 above. 
@@ -30,3 +30,11 @@ Steps to create a reusable wrapper using this library:
   - Update the `describeCode()` function to use the proper function name and reference any additional dependencies. 
 4. Run `npm run build-chf` to compile/build the code to create `./build/yourRenderer-chf.js`. 
 5. Create a sample React-based chart in a Gist to make sure the new renderer is working as expected. 
+
+## Phase 3 - Publish to NPM (Rho specifi)
+
+1. Confirm that you have the latest version of the repo checked out on your computer
+2. Using a shell, browse to the root directory for the repo
+3. Login to npm via `npm adduser --always-auth` (at Rho use the `rhographics` username and password)
+4. Confirm that the package.json file is up to date (especially the version field)
+4. Publish the package by typing `npm publish`
