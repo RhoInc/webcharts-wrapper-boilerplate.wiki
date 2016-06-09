@@ -31,7 +31,7 @@ Steps to create a reusable wrapper using this library:
 4. Run `npm run build-chf` to compile/build the code to create `./build/yourRenderer-chf.js`. 
 5. Create a sample React-based chart in a Gist to make sure the new renderer is working as expected. 
 
-## Phase 3 - Publish to NPM (Rho specifi)
+## Phase 3 - Publish to NPM
 
 1. Confirm that you have the latest version of the repo checked out on your computer
 2. Using a shell, browse to the root directory for the repo
