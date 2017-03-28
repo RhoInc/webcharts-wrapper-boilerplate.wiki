@@ -1,4 +1,4 @@
-#Process to Create Wrapper Functions
+# Process to Create Wrapper Functions
 
 ## Phase 1 - Vanilla JavaScript 
 **Requires D3 and Webcharts only**
