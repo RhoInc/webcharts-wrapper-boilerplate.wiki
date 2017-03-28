@@ -1,4 +1,4 @@
-#Overview
+# Overview
 
 This library provides boilerplate code for creating re-usable webcharts wrapper functions via [node.js](https://nodejs.org/). This boilerplate code extends webcharts to allow users to package together customized behavior beyond those available in the [standard webcharts library](https://github.com/RhoInc/Webcharts) including: 
 
@@ -8,7 +8,7 @@ This library provides boilerplate code for creating re-usable webcharts wrapper 
 
 Several [examples](#examples) using this framework are available. 
 
-#Boilerplate files
+# Boilerplate files
 
 In addition to placeholders for the standard README.md and LICENSE.md files, this boilerplate library includes files which can be customized for each wrapper function. Two separate build processes are included in the boilerplate code. The first is for vanilla javascript and creates a simple stand-alone javascript function. The second build process creates a react.js component that is suitable for use with the soon-to-be-publicly-releases ChartFoundry platform. 
 
@@ -43,7 +43,7 @@ The build process creates 2 compiled files in the build folder files:
 - The final vanilla javascript file to be included in webpages is `.\build\yourRendererName.js`. It is generated using the files listed above with the `npm run build` command. 
 - The final ChartFoundry file is `.\build\yourRendererName-react.js`. It is generated using the `npm run build-react` command. 
 
-#Examples
+# Examples
 Libraries built using this library as the base:
 - [Adverse Event Timelines](https://github.com/RhoInc/se-ae-timelines/)
 - [Safety Histogram](https://github.com/RhoInc/safety-histogram)
